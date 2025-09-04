@@ -2,7 +2,12 @@ import { Button } from "@/components/ui/button";
 import { Search, MapPin } from "lucide-react";
 import heroImage from "@/assets/jharkhand-hero.jpg";
 
-export function HeroSection() {
+interface HeroSectionProps {
+  onExploreHotels?: () => void;
+  onViewOnMap?: () => void;
+}
+
+export function HeroSection({ onExploreHotels, onViewOnMap }: HeroSectionProps) {
   return (
     <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0">
@@ -28,7 +33,11 @@ export function HeroSection() {
         
         <div className="fade-in-up-delay">
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button size="lg" className="tourism-button-primary text-lg px-8 py-3">
+            <Button 
+              size="lg" 
+              className="tourism-button-primary text-lg px-8 py-3"
+              onClick={onExploreHotels}
+            >
               <Search className="w-5 h-5 mr-2" />
               Explore Hotels
             </Button>
@@ -36,6 +45,7 @@ export function HeroSection() {
               variant="outline" 
               size="lg" 
               className="text-white border-white/30 hover:bg-white/10 text-lg px-8 py-3"
+              onClick={onViewOnMap}
             >
               <MapPin className="w-5 h-5 mr-2" />
               View on Map

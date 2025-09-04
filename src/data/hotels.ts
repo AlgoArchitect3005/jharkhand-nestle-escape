@@ -1,6 +1,13 @@
 import hotelRanchi from "@/assets/hotel-ranchi.jpg";
 import hotelDeoghar from "@/assets/hotel-deoghar.jpg";
 import hotelJamshedpur from "@/assets/hotel-jamshedpur.jpg";
+import hotelRaindew from "@/assets/hotel-raindew.jpg";
+import hotelCapitolHill from "@/assets/hotel-capitol-hill.jpg";
+import hotelTempleView from "@/assets/hotel-temple-view.jpg";
+import hotelSteelPalace from "@/assets/hotel-steel-palace.jpg";
+import hotelForestRetreat from "@/assets/hotel-forest-retreat.jpg";
+import hotelHeritagePalace from "@/assets/hotel-heritage-palace.jpg";
+import hotelLakeView from "@/assets/hotel-lake-view.jpg";
 
 export interface Hotel {
   id: string;
@@ -201,6 +208,256 @@ export const hotels: Hotel[] = [
         images: [hotelDeoghar],
         description: "Eco-friendly non-AC cottages with natural cooling.",
         amenities: ["Fan", "Free WiFi", "TV", "Forest View"]
+      }
+    }
+  },
+
+  // More Ranchi Hotels  
+  {
+    id: "ranchi-3",
+    name: "Hotel Raindew",
+    rating: 4.7,
+    image: hotelRaindew,
+    location: "Lalpur",
+    district: "Ranchi",
+    priceRange: "₹4,200 - ₹6,800",
+    description: "Premium luxury hotel with world-class amenities and exceptional service in the heart of Ranchi.",
+    address: "Lalpur Road, Near Nucleus Mall, Ranchi, Jharkhand 834001",
+    coordinates: [23.3441, 85.3096],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Hotel+Raindew+Ranchi",
+    gallery: [hotelRaindew, hotelRaindew, hotelRaindew],
+    rooms: {
+      ac: {
+        images: [hotelRaindew],
+        description: "Luxurious AC suites with panoramic city views and premium amenities.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Mini Bar", "Spa Access"]
+      },
+      nonAc: {
+        images: [hotelRaindew],
+        description: "Elegant non-AC rooms with modern furnishings and garden views.",
+        amenities: ["Fan", "Free WiFi", "Room Service", "TV"]
+      }
+    }
+  },
+  {
+    id: "ranchi-4", 
+    name: "Capitol Hill Resort",
+    rating: 4.8,
+    image: hotelCapitolHill,
+    location: "Hill Top Road",
+    district: "Ranchi",
+    priceRange: "₹5,500 - ₹8,200",
+    description: "Exclusive hilltop resort offering breathtaking valley views and premium hospitality experience.",
+    address: "Hill Top Road, Upper Bazaar, Ranchi, Jharkhand 834001",
+    coordinates: [23.3558, 85.3347],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Capitol+Hill+Resort+Ranchi",
+    gallery: [hotelCapitolHill, hotelCapitolHill, hotelCapitolHill],
+    rooms: {
+      ac: {
+        images: [hotelCapitolHill],
+        description: "Spectacular AC rooms with valley views and luxury amenities.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Balcony", "Valley View", "Mini Bar"]
+      },
+      nonAc: {
+        images: [hotelCapitolHill],
+        description: "Comfortable non-AC rooms with hill station charm.",
+        amenities: ["Fan", "Free WiFi", "Room Service", "TV", "Mountain View"]
+      }
+    }
+  },
+
+  // More Deoghar Hotels
+  {
+    id: "deoghar-2",
+    name: "Sacred Temple View",
+    rating: 4.4,
+    image: hotelTempleView,
+    location: "Temple Road",
+    district: "Deoghar",
+    priceRange: "₹2,800 - ₹4,200",
+    description: "Peaceful hotel with direct temple views, perfect for spiritual seekers and pilgrims.",
+    address: "Temple Road, Near Baba Baidyanath Temple, Deoghar, Jharkhand 814112",
+    coordinates: [24.4823, 86.6956],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Sacred+Temple+View+Deoghar",
+    gallery: [hotelTempleView, hotelTempleView, hotelTempleView],
+    rooms: {
+      ac: {
+        images: [hotelTempleView],
+        description: "Serene AC rooms with temple views and spiritual atmosphere.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Temple View", "Prayer Room"]
+      },
+      nonAc: {
+        images: [hotelTempleView],
+        description: "Simple non-AC rooms for budget-conscious pilgrims.",
+        amenities: ["Fan", "Free WiFi", "TV", "Temple View"]
+      }
+    }
+  },
+
+  // More Jamshedpur Hotels
+  {
+    id: "jamshedpur-2",
+    name: "Steel Palace Hotel",
+    rating: 4.5,
+    image: hotelSteelPalace,
+    location: "Sakchi",
+    district: "Jamshedpur",
+    priceRange: "₹3,800 - ₹5,500",
+    description: "Contemporary business hotel designed for corporate travelers and steel industry professionals.",
+    address: "Sakchi Market Area, Jamshedpur, Jharkhand 831001", 
+    coordinates: [22.8046, 86.2029],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Steel+Palace+Hotel+Jamshedpur",
+    gallery: [hotelSteelPalace, hotelSteelPalace, hotelSteelPalace],
+    rooms: {
+      ac: {
+        images: [hotelSteelPalace],
+        description: "Modern AC rooms with business facilities and urban views.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Work Desk", "Business Center"]
+      },
+      nonAc: {
+        images: [hotelSteelPalace],
+        description: "Comfortable non-AC rooms with essential business amenities.",
+        amenities: ["Fan", "Free WiFi", "TV", "Work Desk"]
+      }
+    }
+  },
+
+  // More Bokaro Hotels
+  {
+    id: "bokaro-2",
+    name: "Heritage Palace Bokaro",
+    rating: 4.3,
+    image: hotelHeritagePalace,
+    location: "Sector 1",
+    district: "Bokaro", 
+    priceRange: "₹3,200 - ₹4,800",
+    description: "Heritage-style hotel combining traditional architecture with modern comfort in planned city.",
+    address: "Sector 1, City Centre, Bokaro Steel City, Jharkhand 827001",
+    coordinates: [23.6693, 86.1511],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Heritage+Palace+Bokaro",
+    gallery: [hotelHeritagePalace, hotelHeritagePalace, hotelHeritagePalace],
+    rooms: {
+      ac: {
+        images: [hotelHeritagePalace],
+        description: "Elegant AC rooms with heritage décor and modern amenities.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Heritage Décor"]
+      },
+      nonAc: {
+        images: [hotelHeritagePalace],
+        description: "Traditional non-AC rooms with vintage charm.",
+        amenities: ["Fan", "Free WiFi", "TV", "Traditional Décor"]
+      }
+    }
+  },
+
+  // More Hazaribagh Hotels
+  {
+    id: "hazaribagh-2",
+    name: "Forest Retreat Resort",
+    rating: 4.7,
+    image: hotelForestRetreat,
+    location: "National Park Road",
+    district: "Hazaribagh",
+    priceRange: "₹4,500 - ₹7,200",
+    description: "Eco-luxury resort nestled in dense forests, offering wildlife experiences and nature immersion.",
+    address: "Hazaribagh National Park Road, Forest Area, Hazaribagh, Jharkhand 825301",
+    coordinates: [23.9929, 85.3647],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Forest+Retreat+Resort+Hazaribagh",
+    gallery: [hotelForestRetreat, hotelForestRetreat, hotelForestRetreat],
+    rooms: {
+      ac: {
+        images: [hotelForestRetreat],
+        description: "Luxury forest cottages with AC and wildlife viewing decks.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Forest View", "Wildlife Deck", "Nature Trails"]
+      },
+      nonAc: {
+        images: [hotelForestRetreat],
+        description: "Eco-friendly cottages with natural ventilation and forest ambiance.",
+        amenities: ["Fan", "Free WiFi", "TV", "Forest View", "Nature Trails"]
+      }
+    }
+  },
+
+  // Dhanbad District
+  {
+    id: "dhanbad-1",
+    name: "Lake View Resort",
+    rating: 4.4,
+    image: hotelLakeView,
+    location: "Maithon Dam",
+    district: "Dhanbad",
+    priceRange: "₹3,600 - ₹5,400",
+    description: "Scenic lakeside resort offering water activities and tranquil mountain views.",
+    address: "Maithon Dam Road, Dhanbad, Jharkhand 828207",
+    coordinates: [23.6888, 86.8511],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Lake+View+Resort+Dhanbad",
+    gallery: [hotelLakeView, hotelLakeView, hotelLakeView],
+    rooms: {
+      ac: {
+        images: [hotelLakeView],
+        description: "Premium AC rooms with panoramic lake views and water sport access.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Lake View", "Boating", "Fishing"]
+      },
+      nonAc: {
+        images: [hotelLakeView],
+        description: "Comfortable non-AC rooms with lake views and nature access.",
+        amenities: ["Fan", "Free WiFi", "TV", "Lake View"]
+      }
+    }
+  },
+
+  // Gumla District  
+  {
+    id: "gumla-1",
+    name: "Tribal Heritage Resort",
+    rating: 4.2,
+    image: hotelForestRetreat,
+    location: "Tribal Village",
+    district: "Gumla",
+    priceRange: "₹2,800 - ₹4,200",
+    description: "Authentic tribal culture experience with traditional hospitality and local cuisine.",
+    address: "Village Road, Gumla District, Jharkhand 835207",
+    coordinates: [23.0413, 84.5419],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Tribal+Heritage+Resort+Gumla",
+    gallery: [hotelForestRetreat, hotelForestRetreat, hotelForestRetreat],
+    rooms: {
+      ac: {
+        images: [hotelForestRetreat],
+        description: "Cultural AC rooms with tribal art and modern comfort.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Cultural Shows", "Local Cuisine"]
+      },
+      nonAc: {
+        images: [hotelForestRetreat],
+        description: "Traditional non-AC cottages with authentic tribal architecture.",
+        amenities: ["Fan", "Free WiFi", "TV", "Cultural Experience"]
+      }
+    }
+  },
+
+  // Simdega District
+  {
+    id: "simdega-1", 
+    name: "Hill Station Lodge",
+    rating: 4.1,
+    image: hotelCapitolHill,
+    location: "Hill Station",
+    district: "Simdega",
+    priceRange: "₹2,400 - ₹3,600",
+    description: "Cozy hill station lodge offering mountain treks and scenic valley views.",
+    address: "Hill Station Road, Simdega, Jharkhand 835223",
+    coordinates: [22.6173, 84.4251],
+    bookingUrl: "https://www.booking.com/searchresults.html?ss=Hill+Station+Lodge+Simdega",
+    gallery: [hotelCapitolHill, hotelCapitolHill, hotelCapitolHill],
+    rooms: {
+      ac: {
+        images: [hotelCapitolHill],
+        description: "Cozy AC rooms with mountain views and trekking access.",
+        amenities: ["Air Conditioning", "Free WiFi", "Room Service", "TV", "Mountain View", "Trekking Guides"]
+      },
+      nonAc: {
+        images: [hotelCapitolHill],
+        description: "Simple non-AC rooms perfect for mountain adventurers.",
+        amenities: ["Fan", "Free WiFi", "TV", "Mountain View"]
       }
     }
   }

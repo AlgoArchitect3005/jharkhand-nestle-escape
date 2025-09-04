@@ -1,10 +1,25 @@
 import { Navigation } from "@/components/Navigation";
 import { HeroSection } from "@/components/HeroSection";
+import { FeaturedCarousel } from "@/components/FeaturedCarousel";
 import { HotelCard } from "@/components/HotelCard";
 import { hotels } from "@/data/hotels";
 import { Badge } from "@/components/ui/badge";
+import { useRef } from "react";
 
 const Index = () => {
+  const hotelsRef = useRef<HTMLElement>(null);
+  
+  const scrollToHotels = () => {
+    hotelsRef.current?.scrollIntoView({ 
+      behavior: 'smooth',
+      block: 'start'
+    });
+  };
+
+  const openMapView = () => {
+    // Open interactive map view - could be expanded to a modal or separate page
+    window.open('https://www.google.com/maps/search/hotels+in+jharkhand+india', '_blank');
+  };
   // Group hotels by district
   const hotelsByDistrict = hotels.reduce((acc, hotel) => {
     if (!acc[hotel.district]) {
@@ -18,9 +33,14 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navigation />
       
-      <HeroSection />
+      <HeroSection 
+        onExploreHotels={scrollToHotels}
+        onViewOnMap={openMapView}
+      />
       
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <FeaturedCarousel />
+      
+      <main ref={hotelsRef} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             Discover Hotels Across Jharkhand
