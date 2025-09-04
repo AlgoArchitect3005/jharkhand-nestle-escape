@@ -2,41 +2,67 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Jharkhand Tourism Design System - Inspired by natural landscapes */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Base colors */
+    --background: 45 100% 99%;
+    --foreground: 140 8% 15%;
 
+    /* Card system */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 140 8% 15%;
 
+    /* Popover */
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 140 8% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Primary - Forest Green inspired by Jharkhand's forests */
+    --primary: 140 60% 25%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 140 60% 20%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Secondary - Warm earth tones */
+    --secondary: 35 25% 92%;
+    --secondary-foreground: 140 8% 15%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted tones */
+    --muted: 35 15% 95%;
+    --muted-foreground: 140 5% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Accent - Sunrise orange */
+    --accent: 25 95% 65%;
+    --accent-foreground: 0 0% 98%;
+    --accent-hover: 25 95% 55%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Border and input */
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 140 60% 25%;
 
-    --radius: 0.5rem;
+    /* Tourism specific colors */
+    --tourism-gold: 40 95% 55%;
+    --tourism-forest: 140 70% 20%;
+    --tourism-sky: 200 85% 70%;
+    --tourism-earth: 30 40% 60%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--tourism-forest)), hsl(var(--tourism-gold)));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(35 25% 97%));
+    --gradient-button: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--accent-hover)));
+
+    /* Shadows */
+    --shadow-card: 0 4px 20px -2px hsl(var(--tourism-forest) / 0.1);
+    --shadow-card-hover: 0 8px 30px -2px hsl(var(--tourism-forest) / 0.15);
+    --shadow-hero: 0 20px 60px -10px hsl(var(--tourism-forest) / 0.3);
+
+    /* Radius */
+    --radius: 0.75rem;
 
     --sidebar-background: 0 0% 98%;
 
@@ -101,5 +127,52 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  /* Tourism specific utility classes */
+  .tourism-card {
+    @apply bg-card border border-border rounded-[var(--radius)] transition-all duration-300 hover:shadow-[var(--shadow-card-hover)];
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+  }
+  
+  .tourism-button-primary {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50;
+    background: var(--gradient-button);
+    color: hsl(var(--accent-foreground));
+    padding: 0.5rem 1rem;
+  }
+  
+  .tourism-button-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-card-hover);
+  }
+  
+  .tourism-hero {
+    background: var(--gradient-hero);
+    box-shadow: var(--shadow-hero);
+  }
+
+  /* Smooth animations */
+  .fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+  
+  .fade-in-up-delay {
+    animation: fadeInUp 0.6s ease-out 0.2s forwards;
+    opacity: 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
