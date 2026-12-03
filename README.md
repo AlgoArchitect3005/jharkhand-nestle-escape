@@ -1,43 +1,58 @@
-# Welcome to our project
+# Jharkhand Nestle Escape
 
-## Project info
+**Jharkhand Nestle Escape** is a modern web application designed to help travelers discover, explore, and plan nature retreats and getaways across Jharkhand. Built with React, TypeScript, and Supabase, it provides a responsive, user-friendly interface for browsing destinations, viewing stay details, and managing bookings.
 
-**URL**: https://lovable.dev/projects/a8f71791-9b76-4b47-b14d-7ad08b38981a
+## Tech Stack
 
-## How can I edit this code?
+- **Frontend:** React (TypeScript / TSX), Vite
+- **Styling & UI:** Tailwind CSS, shadcn-ui
+- **Backend & Database:** Supabase
 
-There are several ways of editing your application.
+## Getting Started
 
-**Use your preferred IDE**
+### Prerequisites
 
-If you want to work locally using your own IDE, you can clone this repo and push changes.
+- [Node.js](https://nodejs.org) (v18+ recommended)
+- npm or [Bun](https://bun.sh)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Installation
 
-Follow these steps:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd jharkhand-nestle-escape
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+2. **Install dependencies:**
+   ```bash
+   npm install
+   # or: bun install
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+3. **Configure environment variables:**
+   Create or update the `.env` file in the root directory with your Supabase credentials:
+   ```env
+   VITE_SUPABASE_URL=your_supabase_project_url
+   VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+   ```
 
-# Step 3: Install the necessary dependencies.
-npm i
+4. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+## Project Structure
+
+```text
+├── public/          # Static assets
+├── src/             # React components, pages, hooks, and utilities
+├── supabase/        # Supabase configuration, migrations, and functions
+└── index.html       # Entry HTML file
 ```
 
+## Available Scripts
 
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
+- `npm run dev` — Starts the local development server
+- `npm run build` — Builds the application for production
+- `npm run preview` — Previews the production build locally
+- `npm run lint` — Runs ESLint to check for code issues
